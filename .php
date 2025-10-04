@@ -1,0 +1,10 @@
+<html>
+<head>
+</head>
+<body>
+<?php
+$a=10;
+echo$a;
+?>
+</body>
+</html>
